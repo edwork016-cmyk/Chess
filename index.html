@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chess</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <header class="topbar">
+
+        <div>
+            <h1>♟ Chess</h1>
+            <p id="status">Oq yuradi</p>
+        </div>
+
+        <div class="top-buttons">
+            <button id="newGame">
+                Yangi o‘yin
+            </button>
+        </div>
+
+    </header>
+
+
+    <!-- BOT SETTINGS -->
+
+    <section class="bot-panel">
+
+        <div class="bot-title">
+            🤖 O‘yin rejimi
+        </div>
+
+        <div class="bot-options">
+
+            <button
+                class="mode-button active"
+                data-mode="pvp"
+            >
+                👥 Odam vs Odam
+            </button>
+
+            <button
+                class="mode-button"
+                data-mode="easy"
+            >
+                🤖 Bot — Oson
+            </button>
+
+            <button
+                class="mode-button"
+                data-mode="hard"
+            >
+                🤖 Bot — Qiyin
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <main>
+
+        <!-- CHESS -->
+
+        <section class="game-container">
+
+            <div class="player black-player">
+
+                <span>
+                    ♚ Qora
+                </span>
+
+                <span id="blackCaptured"></span>
+
+            </div>
+
+
+            <div class="board-wrapper">
+
+                <div id="board" class="board"></div>
+
+            </div>
+
+
+            <div class="player white-player">
+
+                <span>
+                    ♔ Oq
+                </span>
+
+                <span id="whiteCaptured"></span>
+
+            </div>
+
+        </section>
+
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <h2>♟ Chess</h2>
+
+
+            <div class="turn-card">
+
+                <span>Navbat</span>
+
+                <strong id="turn">
+                    Oq
+                </strong>
+
+            </div>
+
+
+            <div class="moves-card">
+
+                <h3>
+                    Yurishlar
+                </h3>
+
+                <div id="moves"></div>
+
+            </div>
+
+        </aside>
+
+    </main>
+
+</div>
+
+
+<!-- GAME OVER -->
+
+<div
+    id="gameOver"
+    class="game-over hidden"
+>
+
+    <div class="game-over-box">
+
+        <div id="gameOverIcon" class="game-over-icon">
+            🏆
+        </div>
+
+        <h2 id="gameOverTitle">
+            Oq yutdi!
+        </h2>
+
+        <p id="gameOverText">
+            Shaxmat yakunlandi.
+        </p>
+
+        <button id="gameOverNewGame">
+            Yangi o‘yin
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- PROMOTION -->
+
+<div
+    id="promotion"
+    class="promotion hidden"
+>
+
+    <div class="promotion-box">
+
+        <h2>
+            Figurani tanlang
+        </h2>
+
+        <div class="promotion-buttons">
+
+            <button data-piece="q">
+                ♕
+            </button>
+
+            <button data-piece="r">
+                ♖
+            </button>
+
+            <button data-piece="b">
+                ♗
+            </button>
+
+            <button data-piece="n">
+                ♘
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
